@@ -1,0 +1,3 @@
+{"id": "INV-CLEAN-01", "vendor": "Acme Supplies", "amount": 850.00,
+ "currency": "USD", "date": "2026-06-10", "category": "office_supplies",
+ "tax_code": "GST-18", "has_receipt": true, "invoice_no": "ACM-1290"}

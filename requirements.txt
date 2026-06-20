@@ -1,0 +1,5 @@
+# Core (offline engine, MCP server, tests) -- no API key needed:
+mcp>=1.2.0
+# LLM agent path (agents.py / `adk run`) -- needs a Gemini API key:
+google-adk>=0.2.0
+python-dotenv>=1.0.0
